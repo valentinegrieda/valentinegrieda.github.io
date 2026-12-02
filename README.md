@@ -15,7 +15,7 @@ Built with plain HTML, CSS and JavaScript — no build step, ready for GitHub Pa
 index.html        page content
 style.css         styles
 script.js         menu, scroll effects
-*.jpg, favicon.svg images
+assets/favicon.svg
 ```
 
 ## Publish with GitHub Pages
